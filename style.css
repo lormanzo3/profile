@@ -83,6 +83,12 @@ a {
   transition: 0.2s ease;
 }
 
+.gif-drake {
+  border-radius: 5%;
+  width: 260px;
+  height: 200px;
+}
+
 @media (max-width: 960px) {
   /* For a screen < 960px, this CSS will be read */
   .main-container {
