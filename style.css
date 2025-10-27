@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+  background-color: #bfb18f;
+  font-family: "Zalando Sans SemiExpanded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  text-align: center;
+}
+
+h1,h2 {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(22, 79, 22);
+}
+
+h1 {
+  font-size: 300%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.main-container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #a59266;
+  padding: 24px;
+  margin: 80px;
+  border-radius: 15%;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+.img-profile {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: left;
+}
+
+.btn-github {
+  background-color: rgb(22, 79, 22);
+  color: rgb(0, 0, 0);
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  padding: 8px 24px;
+  border-radius: 15%;
+  margin-top: 16px;
+  display: inline-block;
+}
+
+.btn-github:hover {
+  background-color: #a39a9a;
+  transition: 0.2s ease;
+}
+
+.list-inline li{
+  display: inline-block;
+  margin: 16px;
+}
+
+.list-inline {
+  padding: 0;
+}
+
+.list-icon {
+  color: rgb(0, 0, 0);
+  font-size: 48px;
+}
+
+.list-icon:hover {
+  color: rgb(22, 79, 22);;
+  transition: 0.2s ease;
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .main-container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .main-container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .main-container {
+    width: 300px;
+  }
+}
